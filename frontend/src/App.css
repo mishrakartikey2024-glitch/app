@@ -1,3 +1,22 @@
+.App {
+  text-align: center;
+  background: #000000;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Ensure smooth scrolling and proper viewport handling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #000000;
+  overflow-x: hidden;
+}
+
 .App-logo {
     height: 40vmin;
     pointer-events: none;
